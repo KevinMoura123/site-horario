@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha seu horário</title>
+    <style>
+        body {
+            background: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 { font-size: 28px; margin-bottom: 10px; color:#f5f5f5; }
+        h2 { font-size: 18px; font-weight: 300; color: #d2d2d2; margin-bottom: 30px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            width: 90%;
+            margin: auto;
+        }
+
+        button {
+            background: #222;
+            color: #fff;
+            padding: 12px 0;
+            border-radius: 8px;
+            border: 1px solid #333;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        button:hover { background: #444; }
+
+        .off {
+            background: #333;
+            opacity: 0.3;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Escolha seu horário e deixe o resto comigo</h1>
+    <h2>Domingo — 07 de Dezembro</h2>
+
+    <div class="grid">
+        <button onclick="openForm('11:00')">11:00</button>
+        <button onclick="openForm('11:30')">11:30</button>
+        <button class="off">12:00</button>
+        <button onclick="openForm('12:30')">12:30</button>
+        <button onclick="openForm('13:00')">13:00</button>
+        <button onclick="openForm('13:30')">13:30</button>
+        <button onclick="openForm('14:00')">14:00</button>
+        <button onclick="openForm('14:30')">14:30</button>
+        <button class="off">15:00</button>
+        <button onclick="openForm('15:30')">15:30</button>
+        <button onclick="openForm('16:00')">16:00</button>
+        <button class="off">16:30</button>
+        <button class="off">17:00</button>
+        <button class="off">17:30</button>
+        <button class="off">18:00</button>
+        <button class="off">18:30</button>
+        <button class="off">19:00</button>
+        <button onclick="openForm('19:30')">19:30</button>
+        <button onclick="openForm('20:00')">20:00</button>
+        <button onclick="openForm('20:30')">20:30</button>
+        <button onclick="openForm('21:00')">21:00</button>
+    </div>
+
+    <script>
+        function openForm(hour){
+            window.location.href = `https://formsubmit.co/kevin.moura132@gmail.com?horario=${hour}`;
+        }
+    </script>
+</body>
+</html>
